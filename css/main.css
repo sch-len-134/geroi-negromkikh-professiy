@@ -1,0 +1,478 @@
+* {
+	margin:0;
+	padding:0;
+	font-family: "Century Gothic",  sans-serif;
+	font-weight: bold;
+  }
+.historyimg  img{
+width:100%;
+}
+.itc-slider__item img {
+	width:100%;
+}
+a {
+	text-decoration: none;
+	color: #000;
+}
+.animate__animated.animate__pulse {
+  --animate-duration: 2s;
+}
+body {
+	width: 100%;
+    display: flex;
+    background: url(../img/shapka.jpg) no-repeat fixed;
+    flex-direction: column;
+    align-items: center;
+    align-content: space-around;
+    overflow-x: hidden; /* Предотвращает горизонтальный скролл */
+    background-size: cover;
+}
+main {
+	width: 80%;
+	background: #fff;
+	border-radius: 15px;
+}
+main p {
+	text-align: justify;
+	margin: 10px;
+}
+#wrapper {
+	width: 100%;
+}
+.logo {
+    width: 150px;
+    height: auto;
+}
+.obertka {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container2 {
+  width: 100%;
+  display: flex;
+}
+.slide {
+  height: 80vh;
+  border-radius:20px;
+  margin: 10px;
+  cursor: pointer;
+  color: #fff;
+  flex:1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  transition: all 500ms ease-in-out;
+}
+.slide.active {
+  flex: 3.5;
+}
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Ключевое изменение - было space-evenly */
+    width: 100%;
+    margin: 5px auto;
+    padding: 0 20px; /* Добавляем отступы по бокам */
+    box-sizing: border-box;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0; /* Предотвращает сжатие логотипа */
+}
+.menu {
+    display: flex;
+    gap: 25px;
+    margin-left: auto; /* Прижимает меню к правому краю */
+    flex-shrink: 0; /* Предотвращает сжатие меню */
+    flex-wrap: wrap; /* Позволяет переносить элементы на новую строку */
+    justify-content: flex-end;
+    max-width: 80%; /* Ограничиваем максимальную ширину */
+    box-sizing: border-box;
+}
+.center .maintxt {
+	margin: 20px;
+	border:none;
+	background:none;
+}
+.mainpng {
+	width: 100%;
+}
+p {
+	margin: 10px 0;
+	text-align: center;
+}
+.ourclass {
+	font-size: 58px;
+	line-height: 58px;
+	letter-spacing: 0.115em;
+	color: #5a5757;
+	text-align: center;
+	background: radial-gradient(circle, rgba(11, 109, 214, 0.451) 12%, rgb(191, 211, 243) 98%);
+	padding: 10px 0;
+}
+.prinyatietxt {
+	font-size: 22px;
+	line-height: 22px;
+	letter-spacing: 0.113m;
+	color: #6a6a6a;
+	text-align:center;
+	background: radial-gradient(circle, rgba(11, 109, 214, 0.451) 12%, rgb(191, 211, 243) 98%);
+	padding: 10px 0;
+}
+
+.footer {
+	display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-content: center;
+    align-items: center;
+}
+.logofooter {
+    width: 150px; 
+    height: auto;
+}
+footer {
+		width: 100%;
+	background: #5c9fcc;
+}
+.uppend {
+	position: fixed;
+	right:30px;
+	bottom: 30px;
+}
+.btn1 {
+	color: #fffdfd;
+	font-size: 22px;
+	line-height: 22px;
+}
+.btn2{
+	font-size: 22px;
+	line-height: 22px;
+	color: #19527a;
+}
+.shine-button {
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 20px; /* Еще больше отступы */
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #5c9fcc; /* Толще граница */
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    color: #5c9fcc;
+    transition: all .3s ease-in-out; /* Только для основных свойств кнопки */
+    font-size: 20px; /* Еще больше шрифт */
+    font-weight: bold;
+    min-width: 140px; /* Минимальная ширина кнопок */
+    text-align: center;
+    flex-shrink: 1; /* Позволяет сжиматься */
+    box-sizing: border-box;
+}
+.shine-button:before {
+    content: "";
+    background: linear-gradient(90deg, rgba(255, 255, 255, .2), rgba(255, 255, 255, .6));
+    height: 120px; /* Увеличил высоту эффекта */
+    width: 80px; /* Увеличил ширину эффекта */
+    position: absolute;
+    top: -30px; /* Поднял выше для покрытия увеличенной кнопки */
+    left: -200px; /* Начальная позиция дальше за левым краем */
+    transform: skewX(-45deg);
+    transition: none; /* Убрать transition из обычного состояния */
+}
+.shine-button:hover {
+    background: #5c9fcc;
+    color: #fff;
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(92, 159, 204, 0.4);
+}
+.shine-button:hover:before {
+    left: 550px; /* Увеличил конечную позицию для больших кнопок */
+    transition: left .6s ease-in-out; /* Добавить transition только для hover */
+}
+iframe {
+	text-align:center;
+}
+
+/* Стили для слайдера */
+.slider-marinenko {
+            position: relative;
+            max-width: 900px;
+            margin: 30px auto;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+        
+.slides-marinenko {
+            display: flex;
+            transition: transform 1.5s ease-in-out;
+            height: 100%;
+}
+        
+.slide-marinenko {
+            min-width: 100%;
+            position: relative;
+            margin: 0px ;
+}
+        
+.slide-marinenko img {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 500px;
+            object-fit: contain;
+            background-color: #f5f5f5;
+}
+        
+ .slide-marinenko-caption {
+            position: relative;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.1rem;
+}
+        
+.slider-marinenko .prev, 
+.slider-marinenko .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: background-color 0.3s;
+    z-index: 10;
+}
+
+.slider-marinenko .prev:hover, 
+.slider-marinenko .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+.slider-marinenko .prev {
+    left: 0;
+    border-radius: 0 5px 5px 0;
+}
+
+.slider-marinenko .next {
+    right: 0;
+    border-radius: 5px 0 0 5px;
+}        
+               
+ /* Стили для текстовых блоков */
+.content-section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+        
+.content-block {
+    background: #f9f9f9;
+    border-left: 5px solid #d32f2f;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+        
+.content-block:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+        
+.content-block h2 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+        
+.content-block p {
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+        
+.content-block .highlight {
+    background-color: #fff8e1;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px 0;
+    border-left: 3px solid #ffc107;
+}
+        
+.content-block .quote {
+    font-style: italic;
+    color: #666;
+    padding: 15px 20px;
+    background: #f0f0f0;
+    border-radius: 5px;
+    margin: 20px 0;
+    position: relative;
+}
+        
+.content-block .quote:before {
+    content: "";
+    font-size: 3rem;
+    color: #d32f2f;
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    opacity: 0.3;
+}
+        
+  @import url(https://fonts.googleapis.com/css?family=Arvo);
+ul{list-style:none}
+section h2{
+    font-family:Arvo,Arial,sans-serif;
+    font-size:20px;
+    line-height:40px;
+    font-weight:400;
+    text-transform:uppercase;
+    color:#fff;
+    letter-spacing:0.01px
+}
+section{
+    width:85%;
+    min-height:100%;
+    text-align:center;
+    padding:30px 0;
+    margin-bottom:30px;
+    background-color:#fbfbfb;
+    box-shadow:0 0 10px
+}
+section #fullPreview{
+    background-color:#333;
+    border-top:2px solid #333;
+    border-bottom:2px solid #333;
+    padding:50px 0 30px 0;
+    display:none
+}
+section #fullPreview img,section #fullPreview .fullCaption{
+    max-width:960px;
+    margin:0 auto;
+    display:block
+}
+section #fullPreview .fullCaption{
+    font-family:Helvetica,Arial,sans-serif;
+    font-size:13px;
+    line-height:15px;
+    font-weight:300;
+    color:#fff;
+    margin:15px auto 0 auto
+}
+section #fullPreview figure{
+    background-image:url("../img/effects/close.png");
+    background-size:100%;
+    width:30px;
+    height:30px;
+    position:absolute;
+    top:10px;
+    right:20px;
+    cursor:pointer
+}
+section li{
+    display:inline-block;
+    vertical-align:top;
+    position:relative
+}
+section li:hover .overLayer{
+    transition:opacity 0.3s linear;
+    opacity:0.6;
+    display:block;
+    background:gray
+}
+section li:hover .infoLayer{
+    transition:opacity 0.3s linear;
+    opacity:1;
+    display:block
+}
+section li a{
+    display:block;
+    width:240px;
+    height:150px;
+    position:absolute;
+    bottom:10px;
+    left:0;
+    z-index:6
+}
+section li img{
+    border:none;
+    margin:10px 10px 0 0
+}
+section li .overLayer,section li .infoLayer{
+    transition:opacity 0.3s linear;
+    width:240px;
+    height:150px;
+    position:absolute;
+    text-align:center;
+    opacity:0;
+    bottom:10px;
+    left:0;
+    z-index:4
+}
+section li .overLayer ul,section li .infoLayer ul{
+    padding:50px 0 0 0
+}
+section li .overLayer ul li,section li .infoLayer ul li{
+    display:block;
+    margin:0 auto;
+    width:200px;
+    padding:0 0 5px 0
+}
+section li .overLayer ul li:first-child,section li .infoLayer ul li:first-child{
+    border-bottom:2px #fff solid
+}
+section li .overLayer ul li:last-child,section li .infoLayer ul li:last-child{
+    padding:5px 0 0 0;
+    text-transform:lowercase
+}
+section li .overLayer ul li h2,section li .infoLayer ul li h2{
+    font-size:22px
+}
+section li .projectInfo{
+    display:none
+}
+section p{
+    font-family:Georgia,Arial,sans-serif;
+    font-size:18px;
+    line-height:15px;
+    font-weight:100;
+    color:#fff
+}
+
+
+  /* Адаптивность */
+@media (max-width: 768px) {
+.center {
+    flex-direction: column;
+    text-align: center;
+}
+    
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+    
+.shine-button {
+    display: block;
+    margin: 5px 0;
+}
+}

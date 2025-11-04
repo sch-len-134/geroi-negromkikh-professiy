@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  line-height: 40px;
+  text-align: center;
+  font-size: 36px;
+}
+.fon {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: url(../img/fon23.jpg) no-repeat top left;
+  background-size: cover;
+}
+
+body {
+  height: 100vh;
+  background: url(../img/fonlenta.png) no-repeat center center;
+    width: 100%;
+    background-size: cover;
+position: relative;
+}
+.center{
+  background: none;
+    position: absolute;
+    z-index: 10;
+    display: contents;
+}
+li {
+  margin-top: 30px;
+  position: relative;
+  z-index: 2;
+}
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+a{
+	font-family: Arial;
+	font-size: 21px;
+	color: #5c9fcc;
+	background: #5c9fccc8;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  display: block;
+  margin-left:4px;
+  }
+  a span{
+      position: relative;
+      padding: 15px;
+      transition: .5s;
+  }
+  a span:nth-child(1){
+      color: #fff;
+      background:#262626;
+  }
+  a span:nth-child(2){
+      color: #fff;
+      background:#5c9fcc;
+  }
+  a span:nth-child(1)::before{
+      content: attr(data-attr);
+      position: absolute;
+      top: 0;
+      left: 0;
+      background:#590303;
+      padding: 15px;
+      transition: .5s;
+      transform-origin: top;
+      transform: rotateX(90deg) translateY(-50%);  
+  }
+  a:hover span:nth-child(1)::before{
+      transform: rotateX(0) translateY(0);
+  }
+  a span:nth-child(2)::before{
+      content: attr(data-attr);
+      position: absolute;
+      top: 0;
+      left: 0;
+      background:#3c3b3b;
+      padding: 15px;
+      transition: .5s;
+      transform-origin: bottom;
+      transform: rotateX(90deg) translateY(50%);
+  }
+  a:hover span:nth-child(2)::before{
+      transform: rotateX(0) translateY(0);
+  }
+  a span:nth-child(1)::after{
+      content: attr(data-attr);
+      position: absolute;
+      top: 0;
+      left: 0;
+      background:#3c3b3b;
+      padding: 15px;
+      transition: .5s;
+      transform-origin: bottom;
+      transform: rotateX(0deg) translateY(0%);
+  }
+
+  a:hover span:nth-child(1)::after{  
+      transform: rotateX(90deg) translateY(50%);
+  }
+  a span:nth-child(2)::after{
+      content: attr(data-attr);
+      position: absolute;
+      top: 0;
+      left: 0;
+      background:#5c9fcc;
+      padding: 15px;
+      transition: .5s;
+      transform-origin: top;
+      transform: rotateX(0deg) translateY(0%);
+  }
+  a:hover span:nth-child(2)::after{
+      transform: rotateX(90deg) translateY(-50%);
+  }
+ 
+  .pjat a{
+    padding:15px
+      }
+  .chet a{
+    padding:15px
+      }
+  .trit a{
+    padding:15px
+  }
+  .vtor a{
+    padding:15px
+      }
+  .pervi a{
+    padding:15px
+}
+.pjat:hover a{
+background:#590303
+    }
+.chet:hover a{
+  background:#590303
+      }
+.trit:hover a{
+  background:#590303
+      }
+.vtor:hover a{
+  background:#590303
+      }
+.pervi:hover a{
+  background:#590303
+      }
+
+    .pervi, .vtor,.trit, .chet, .pjat {
+    margin-top: 15PX;
+    margin-left:2px;  
+  }
+   .dovoini:active::after {
+    color: #590303;
+  }
+#fon p{
+  color: #fff;
+  text-shadow: 
+    -0   -2px 4px #000000,
+     0   -2px 4px #000000,
+    -0    2px 4px #000000,
+     0    2px 4px #000000,
+    -2px -0   4px #000000,
+     2px -0   4px #000000,
+    -2px  0   4px #000000,
+     2px  0   4px #000000,
+    -1px -2px 4px #000000,
+     1px -2px 4px #000000,
+    -1px  2px 4px #000000,
+     1px  2px 4px #000000,
+    -2px -1px 4px #000000,
+     2px -1px 4px #000000,
+    -2px  1px 4px #000000,
+     2px  1px 4px #000000,
+    -2px -2px 4px #000000,
+     2px -2px 4px #000000,
+    -2px  2px 4px #000000,
+     2px  2px 4px #000000,
+    -2px -2px 4px #000000,
+     2px -2px 4px #000000,
+    -2px  2px 4px #000000,
+     2px  2px 4px #000000;
+     position: relative;
+     top: 16%;
+     left:-90%;
+     max-width: 70%;
+     display: block;
+     transform: translateY(40px);
+     transition: all 1s;
+     font-size: 26px; /* или 16px, 18px и т.д. */
+  line-height: 1.5; /* улучшает читаемость */
+       
+}
+
+.year0 {
+    background: url(../img/dovoini.jpg) no-repeat center center;
+    width: 50%;
+    height: 100vh;
+    background-size: contain;
+    float:right;
+  }
+.year6 {
+  background: url(../img/poslevoini.jpg) no-repeat center center;
+  width: 50%;
+  height: 100vh;
+  background-size: contain;
+  float:right;
+}
+
+.year1{
+  background: url(../img/1941.jpg) no-repeat center center;
+  width: 50%;
+  height: 100vh;
+  background-size: contain;
+  float:right;
+}
+
+  .year2 {
+  background: url(../img/1942.jpg) no-repeat center center;
+  width: 50%;
+  height: 100vh;
+  background-size: contain;
+  float:right;
+  }
+  
+
+  
+  .year3 {
+  background: url(../img/1943.jpg) no-repeat center center;
+  width: 50%;
+  height: 100vh;
+  background-size: contain;
+  float:right;
+  }
+  
+
+.year4 {
+  background: url(../img/1944.jpg) no-repeat center center;
+  width: 50%;
+  height: 100vh;
+  background-size: contain;
+  float:right;
+}
+.year5 {
+  background: url(../img/1945.png) no-repeat center center;
+  width: 50%;
+  height: 100vh;
+  background-size: contain;
+  float:right;
+}
